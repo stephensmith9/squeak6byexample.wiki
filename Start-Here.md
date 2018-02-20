@@ -2,7 +2,7 @@ This wiki is a remix of the original _Squeak by Example_ book Copyright ©️ 20
 
 It attempts to update the original book's content to Squeak 6.0.
 
-The contents of this book are protected under Creative Commons Attribution-ShareAlike 3.0 Unported license.
+The contents of this book are protected under Creative Commons Attribution-ShareAlike 3.0 Unported [license](http://creativecommons.org/licenses/by-sa/3.0/).
 
 _You are free to:_
 
