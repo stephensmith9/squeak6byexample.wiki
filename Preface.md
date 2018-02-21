@@ -57,7 +57,7 @@ If you want to try out these code snippets in Squeak, make sure not to include t
 
 And finally, if there is something for you to do we will use the :mouse: icon.
 
-:mouse: Go ahead and read the [first chapter](https://github.com/stephensmith9/squeak6byexample/wiki/Chapter-1)!
+:mouse: Go ahead and read the [first chapter](../Chapter-1)!
 
 ## Acknowledgements (from the original _Squeak by Example_)
 
