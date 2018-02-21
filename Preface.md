@@ -53,7 +53,7 @@ We have tried to provide as many examples as possible. In particular, there are 
 3 + 4 ==> 7 "if you select 3 + 4 and 'print it', you will see 7"
 ```
 
-If you want to try out these code snippets in Squeak, make sure not to include the ==> symbol when you copy and paste the code.
+If you want to try out these code snippets in Squeak, make sure not to include the ==> symbol (and anything after it) when you copy and paste the code.
 
 And finally, if there is something for you to do we will use the :mouse: icon.
 
