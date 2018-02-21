@@ -1,6 +1,6 @@
 This wiki is a remix of the original _Squeak by Example_ book Copyright ©️ 2007, 2008, 2009 by Andrew P. Black, Stéphane Ducasse, Oscar Nierstrasz, Damien Pollet, Damien Cassou, and Marcus Denker. 
 
-It attempts to update the original book's content to Squeak 6.0. Even though you are reading this within a wiki, we will still refer to the content in its entirety as a book in the event that it eventually gets published to a different medium.
+It attempts to update the original book's content to Squeak 6.0 or later. Even though you are reading this within a wiki, we will still refer to the content in its entirety as a book in the event that it eventually gets published to a different medium.
 
 The contents of this book are protected under Creative Commons Attribution-ShareAlike 3.0 Unported [license](http://creativecommons.org/licenses/by-sa/3.0/).
 
