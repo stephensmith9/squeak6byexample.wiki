@@ -6,7 +6,7 @@ We will use this icon :mouse: to mark places in the text where you should try so
 
 ## 1.1 Getting Started
 
-Squeak is available as a free download from [http://squeak.org/downloads/](http://squeak.org/downloads/). Normally you would download the current release for your operating system from the _Quick Download_ section. However, at the time of this writing, Squeak 6.0 is in alpha status. Next to the Quick Download section is a _Current Alpha Version_ section. See Figure 1 below.
+Squeak is available as a free download from [http://squeak.org/downloads/](http://squeak.org/downloads/). Normally you would download the current release for your operating system from the _Quick Download_ section. However, at the time of this writing, Squeak 6.0 is in alpha status. Next to the Quick Download section is a _Current Alpha Version_ section. See Figure 1.1 below.
 
 ![Download Squeak](https://github.com/stephensmith9/squeak6byexample/raw/master/figures/figure-1-1-download.png)
 
@@ -14,7 +14,48 @@ Squeak is available as a free download from [http://squeak.org/downloads/](http:
 
 It might seem nonsensical to work with an _alpha_ version, but we are not writing production code in this book. If we crash Squeak because of a bug in an alpha version we are actually helping Squeak development by reporting it to the _Squeak - Dev_ mailing list. Once there is a stable 6.0 version we'll stick to that. Be sure to check back here or at the Squeak Download page (or better yet follow the _Squeak - Dev_ mailing list) to watch for a stable 6.0 version.
 
-:mouse: _Follow the download link shown in Figure 1.1 and select the Squeak6.0alpha-17606-32bit folder. From inside the folder, download either the `Squeak6.0alpha-17606-32bit-All-in-One.zip` file or select another zip file that directly matches your platform (e.g. `Squeak6.0alpha-17606-32bit-201704270225-Windows.zip`). The All-in-One version means what it says - you get all platforms in one zip file. It doesn't matter which zip file you download as we will explain the differences in the layout of the expanded files next (it is important to use the same build number, 17606, but if you are in the folder we mentioned previously then all the files in that folder pertain to that build number)._
+:mouse: _Follow the download link shown in Figure 1.1 and select the Squeak6.0alpha-17606-32bit folder. From inside the folder, download either the `Squeak6.0alpha-17606-32bit-All-in-One.zip` file or select another zip file that directly matches your platform (e.g. `Squeak6.0alpha-17606-32bit-201704270225-Windows.zip`). The All-in-One version means what it says — you get all platforms in one zip file. It doesn't matter which zip file you download as we will explain the differences in the layout of the expanded files next (it is important to use the same build number, 17606, but if you are in the folder we mentioned previously then all the files in that folder pertain to that build number)._
+
+📌 Insert updated text here about contents of zip files, file and folder layouts, and explanations of virtual machines, the sources file, and the image file.
+
+Most of the introductory material in this book will work with any version, so if you already have one installed, you may as well continue to use it. However, if you notice differences between the appearance or behaviour of your system and what is described here, do not be surprised. On the other hand, if you are about to download Squeak for the first time,
+you may as well grab the version of Squeak we mention here.
+
+As you work in Squeak, the _image_ and _changes_ files are modified, so you need to make sure that they are writable. Always keep these two files together. Never edit them directly with a text editor, as Squeak uses them to store the objects you work with and to log the changes you make to the source code. It is a good idea to keep a backup copy of the downloaded _image_ and _changes_ files so you can always start with a fresh image and reload your code.
+
+The _sources_ file and the VM can be read-only — they can be shared among different users. All of these files can be placed in the same directory, but it is also possible to put the Virtual Machine and _sources_ file in a separate directory where everyone has access to them. Do whatever works best for your style of working and your operating system.
+
+### Launching
+
+If you are using the All-in-One version it includes _launch_ files for different operating systems:
+
+- Windows — double-click squeak.bat
+- Linux — run squeak.sh from your terminal
+- Mac — the folder ending in .app will appear in Finder as a double-clickable icon
+
+If you are using a zip file version related to your operating system, to start Squeak do whatever your operating system expects: 
+
+- Windows — double-click squeak.exe
+- Linux — run squeak.sh from your terminal
+- Mac — drag the .app folder to your Applications folder
+
+Alternate methods are:
+
+- drag the .image file onto the icon of the virtual machine
+- at the command line type the name of the virtual machine followed by the path to the .image file
+- double-click the.image file
+
+⚠️ Be careful when double-clicking the image file if you have multiple VMs installed on your machine — the operating system may not automatically pick the right one. In this case, it is safer to drag and drop the image onto the intended virtual machine or to use the command line.
+
+🐭 _Start Squeak._
+
+Once Squeak launches, you will see a single window (see Figure 1.2), with two options: Configure or Skip. If you select the Configure option you will be guided through some common settings. We recommend you select Configure as the guided portion provides good explanations of some common settings. If you choose Skip, defaults will be selected for you but you can always change any of the settings later from the main menu.
+
+![Initial Screen](https://github.com/stephensmith9/squeak6byexample/raw/master/figures/figure-1-2-initial-screen.png)
+
+> Figure 1.2: Initial Screen
+
+### First Interaction
 
 To be continued...
 
