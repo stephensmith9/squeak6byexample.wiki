@@ -51,7 +51,7 @@ Alternate methods are:
 
 Once Squeak launches, you will see a single window (see Figure 1.2), with two options: Configure or Skip. If you select the Configure option you will be guided through some common settings. We recommend you select Configure as the guided portion provides good explanations of some common settings. If you choose Skip, defaults will be selected for you but you can always change any of the settings later from the main menu.
 
-ℹ️ _If some of the text appears hidden or obscured during the guided portion of the configuration steps, simply make the window larger (or full-screen) and the layout will auto-adjust._
+ℹ️ _If some of the text appears hidden or obscured during the guided portion of the initial configuration, simply make the window larger (or full-screen) and the layout will auto-adjust._
 
 ![Initial Screen](https://github.com/stephensmith9/squeak6byexample/raw/master/figures/figure-1-2-initial-screen.png)
 
