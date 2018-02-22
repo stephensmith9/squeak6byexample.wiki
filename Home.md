@@ -22,4 +22,4 @@ _under the following conditions:_
 
 **Disclaimer:** Your fair dealing and other rights are in no way affected by the above. This is a human-readable summary of the Legal Code (the full [license](https://creativecommons.org/licenses/by-sa/3.0/legalcode)).
 
-![Creative Commons Logo](../blob/master/images/CreativeCommons-BY-SA.png)
+![Creative Commons Logo](https://github.com/stephensmith9/squeak6byexample/raw/master/images/CreativeCommons-BY-SA.png)
