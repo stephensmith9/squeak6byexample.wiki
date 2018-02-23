@@ -81,13 +81,17 @@ Once pinned, the menu can easily be closed (click the red X icon at the top left
 
 :mouse: _Try opening the World menu, pinning it, repositioning it, and finally closing it._
 
-Other menu types also exist — context and halo menus. If you right-click (or context-click — use the opposite button you used to bring up the _World_ menu) you will get a context menu. It's a completely different _world_ menu. It not only has less options but it's also called 'world', without a capital 'W' (the lowercase name is just to differentiate it from the main World menu — context menus do not always have titles and it's not a requirement for them to be lowercase). Just as with most modern operating systems, the context-menus do what you expect them to do — they provide functions in the context of where you selected to open them.
+Other menu types also exist — context and halo menus. If you right-click (or context-click — use the opposite button you used to bring up the _World_ menu) you will get a context menu (see Figure 1.4 below). It's a completely different _world_ menu. It not only has less options but it's also titled 'world', without a capital 'W' (the lowercase name is just to differentiate it from the main World menu — context menus do not always have titles and it's not a requirement for them to be lowercase). Just as with most modern operating systems, the context-menus do what you expect them to do — they provide functions in the context of where you selected to open them.
+
+![Context Menu](https://github.com/stephensmith9/squeak6byexample/raw/master/figures/figure-1-4-contextmenu.png)
+
+> Figure 1.4: Context Menu
 
 The halo menus are probably something you have not seen before. They are a powerful feature of graphical-driven development and can be used extensively in the Squeak UI. But before we show you how to open and use them we need to address the elephant in the room — naming mouse buttons.
 
 📌 explain the coloured button theory, and how modern day terms are more favourable here.
 
-:mouse: _Explore opening different menu types in other parts of the Squeak interface. Don't worry if you mess something up, you can always close Squeak without saving and open it in the last saved state — before you messed it up._ 😉 
+:mouse: _Explore opening different menu types in other parts of the Squeak interface. Don't worry if you mess something up, you can always close Squeak without saving and then re-open it in the last saved state — before you messed it up._ 😉 
 
 To be continued...
 
