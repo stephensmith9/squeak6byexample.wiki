@@ -27,17 +27,19 @@ The _sources_ file and the VM can be read-only — they can be shared among diff
 
 ### Launching
 
-If you are using the All-in-One version it includes _launch_ files for different operating systems:
+The first step will be to extract the files and folders from the downloaded zip file. For the All-in-One zip file, you should first create a folder to extract the files into, as it contains two files in the root of the zip file that you might not see otherwise. For the platform-specific zip file, it's safe to extract it anywhere on your system as the contents are self-contained in a folder.
+  
+If you downloaded the All-in-One zip file it includes _launch_ files for different operating systems:
 
 - Windows — double-click `squeak.bat`
 - Linux — run `squeak.sh` from your terminal or double-click it from your file manager
 - Mac — the folder ending in .app will appear in Finder as a double-clickable icon
 
-If you are using a zip file version related to your operating system, to start Squeak do whatever your operating system expects: 
+If you downloaded a zip file related to your operating system, do whatever your operating system expects to start Squeak: 
 
 - Windows — double-click `squeak.exe`
 - Linux — run `squeak.sh` from your terminal or double-click it from your file manager
-- Mac — drag the .app folder to your Applications folder
+- Mac — drag the .app folder to your Applications folder and double-click the Squeak icon
 
 Alternate methods are:
 
