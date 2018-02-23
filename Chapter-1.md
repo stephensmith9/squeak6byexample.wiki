@@ -87,7 +87,7 @@ Other menu types also exist — context and halo menus. If you right-click (or c
 
 > Figure 1.4: Context Menu
 
-The halo menus are probably something you have not seen before. They are a powerful feature of graphical-driven development and can be used extensively in the Squeak UI. But before we show you how to open and use them we need to address the elephant in the room — naming mouse buttons.
+The halo menus are probably something you have not seen before. Halos are a powerful feature of graphical-driven development and can be used extensively in the Squeak UI. But before we show you how to open and use them, we need to address the elephant in the room — naming mouse buttons.
 
 📌 AUTHOR NOTE: Explain the coloured button theory, and how modern day terms are more favourable here.
 
