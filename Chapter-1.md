@@ -49,7 +49,7 @@ Alternate methods are:
 
 ⚠️ Be careful when double-clicking the image file if you have multiple VMs installed on your machine — the operating system may not automatically pick the right one. In this case, it is safer to drag and drop the image onto the intended virtual machine or to use the command line.
 
-🐭 _Start Squeak._
+:mouse: _Start Squeak._
 
 Once Squeak launches, you will see a single window (see Figure 1.2), with two options: Configure or Skip. If you select the Configure option you will be guided through some common settings. We recommend you select Configure as the guided portion provides good explanations of some common settings. If you choose Skip, defaults will be selected for you but you can always change any of the settings later from the main menu.
 
@@ -60,6 +60,34 @@ Once Squeak launches, you will see a single window (see Figure 1.2), with two op
 > Figure 1.2: Initial Screen
 
 ### First Interaction
+
+A good place to get started is to read the _Welcome to Squeak_ window. The Help menu also contains many topics of interest.
+
+📌 If the Welcome to Squeak window is closed and Squeak is closed with the `save and quit` option, it's not obvious how to get the window back. All of the contents are available from the Help menu (simply click the first item _Squeak Help_) but the order and layout of the information are slightly different than the initial window. And you don't see the cool balloon graphic any longer. Provide instructions here on how to reinstate the original _Welcome to Squeak_ window.
+
+If you are impatient and don't like to read, it may not be obvious how to do anything within the user interface (UI). Especially since the Squeak UI is not anything like your operating system's UI. This might seem strange to you, but it's intentional. On every platform that you use Squeak, your UI will look identical. The advantage is obvious, but some see this as a disadvantage — your users are already familiar with their operating system's UI and now have to learn another. Do not fear, the UI controls are very intuitive, even for first-time users.
+
+The first thing we'll introduce is the World menu, which you may have already accidentally opened, by clicking on the empty (dark gray) desktop, anywhere outside the _Welcome to Squeak_ window. The menu will appear as in Figure 1.3 below.
+
+![World Menu](https://github.com/stephensmith9/squeak6byexample/raw/master/figures/figure-1-3-worldmenu.png)
+
+> Figure 1.3: The World Menu
+
+Notice that the menu will disappear if you click on the desktop again. Squeak menus stay open after a click-and-release action but only for you to select an option from the menu (the technical term for this is _modality_ — we say that the menu is _modal_). If you want the menu to stay open indefinitely, press the pushpin icon at the top right of the menu. Now you can click outside the menu and it will stay open (though if you click on the desktop again you'll get a second World menu).
+
+ℹ️ _The Welcome to Squeak window is an example of a non-model window._
+
+Once pinned, the menu can easily be closed (click the red X icon at the top left) and even moved around the screen by grabbing the title of the menu and dragging it. See, we told you it would be easy to use the UI!
+
+:mouse: _Try opening the World menu, pinning it, repositioning it, and finally closing it._
+
+Other menu types also exist — context and halo menus. If you right-click (or context-click — use the opposite button you used to bring up the _World_ menu) you will get a context menu. It's a completely different _world_ menu. It not only has less options but it's also called 'world', without a capital 'W' (the lowercase name is just to differentiate it from the main World menu — context menus do not always have titles and it's not a requirement for them to be lowercase). Just as with most modern operating systems, the context-menus do what you expect them to do — they provide functions in the context of where you selected to open them.
+
+The halo menus are probably something you have not seen before. They are a powerful feature of graphical-driven development and can be used extensively in the Squeak UI. But before we show you how to open and use them we need to address the elephant in the room — naming mouse buttons.
+
+📌 explain the coloured button theory, and how modern day terms are more favourable here.
+
+:mouse: _Explore opening different menu types in other parts of the Squeak interface. Don't worry if you mess something up, you can always close Squeak without saving and open it in the last saved state — before you messed it up._ 😉 
 
 To be continued...
 
