@@ -29,14 +29,14 @@ The _sources_ file and the VM can be read-only — they can be shared among diff
 
 If you are using the All-in-One version it includes _launch_ files for different operating systems:
 
-- Windows — double-click squeak.bat
-- Linux — run squeak.sh from your terminal
+- Windows — double-click `squeak.bat`
+- Linux — run `squeak.sh` from your terminal
 - Mac — the folder ending in .app will appear in Finder as a double-clickable icon
 
 If you are using a zip file version related to your operating system, to start Squeak do whatever your operating system expects: 
 
-- Windows — double-click squeak.exe
-- Linux — run squeak.sh from your terminal
+- Windows — double-click `squeak.exe`
+- Linux — run `squeak.sh` from your terminal or double-click it from your file manager
 - Mac — drag the .app folder to your Applications folder
 
 Alternate methods are:
