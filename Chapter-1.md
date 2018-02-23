@@ -43,7 +43,7 @@ Alternate methods are:
 
 - drag the .image file onto the icon of the virtual machine
 - at the command line type the name of the virtual machine followed by the path to the .image file
-- double-click the.image file
+- double-click the .image file
 
 ⚠️ Be careful when double-clicking the image file if you have multiple VMs installed on your machine — the operating system may not automatically pick the right one. In this case, it is safer to drag and drop the image onto the intended virtual machine or to use the command line.
 
