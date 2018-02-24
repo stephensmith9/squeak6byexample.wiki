@@ -16,7 +16,7 @@ It might seem nonsensical to work with an _alpha_ version, but we are not writin
 
 :mouse: _Follow the download link shown in Figure 1.1 and select the Squeak6.0alpha-17606-32bit folder. From inside the folder, download either the `Squeak6.0alpha-17606-32bit-All-in-One.zip` file or select another zip file that directly matches your platform (e.g. `Squeak6.0alpha-17606-32bit-201704270225-Windows.zip`). The All-in-One version means what it says — you get all platforms in one zip file. It doesn't matter which zip file you download as we will explain the differences in the layout of the expanded files next (it is important to use the same build number, 17606, but if you are in the folder we mentioned previously then all the files in that folder pertain to that build number)._
 
-📌 AUTHOR NOTE: Insert updated text here about contents of zip files, file and folder layouts, and explanations of virtual machines, the sources file, and the image file.
+:pushpin: AUTHOR NOTE: Insert updated text here about contents of zip files, file and folder layouts, and explanations of virtual machines, the sources file, and the image file.
 
 Most of the introductory material in this book will work with any version, so if you already have one installed, you may as well continue to use it. However, if you notice differences between the appearance or behaviour of your system and what is described here, do not be surprised. On the other hand, if you are about to download Squeak for the first time,
 you may as well grab the version of Squeak we mention here.
@@ -63,7 +63,7 @@ Once Squeak launches, you will see a single window (see Figure 1.2), with two op
 
 A good place to get started is to read the _Welcome to Squeak_ window. The Help menu also contains many topics of interest.
 
-📌 AUTHOR NOTE: If the Welcome to Squeak window is closed and Squeak is closed with the `save and quit` option, it's not obvious how to get the window back. All of the contents are available from the Help menu (simply click the first item _Squeak Help_) but the order and layout of the information are slightly different than the initial window. And you don't see the cool balloon graphic any longer. Provide instructions here on how to reinstate the original _Welcome to Squeak_ window.
+:pushpin: AUTHOR NOTE: If the Welcome to Squeak window is closed and Squeak is closed with the `save and quit` option, it's not obvious how to get the window back. All of the contents are available from the Help menu (simply click the first item _Squeak Help_) but the order and layout of the information are slightly different than the initial window. And you don't see the cool balloon graphic any longer. Provide instructions here on how to reinstate the original _Welcome to Squeak_ window.
 
 If you are impatient and don't like to read, it may not be obvious how to do anything within the user interface (UI). Especially since the Squeak UI is not anything like your operating system's UI. This might seem strange to you, but it's intentional. On every platform that you use Squeak, your UI will look identical. The advantage is obvious, but some see this as a disadvantage — your users are already familiar with their operating system's UI and now have to learn another. Do not fear, the UI controls are very intuitive, even for first-time users.
 
@@ -89,7 +89,7 @@ Other menu types also exist — context and halo menus. If you right-click (or c
 
 The halo menus are probably something you have not seen before. Halos are a powerful feature of graphical-driven development and can be used extensively in the Squeak UI. But before we show you how to open and use them, we need to address the elephant in the room — naming mouse buttons.
 
-📌 AUTHOR NOTE: Explain the coloured button theory, and how modern day terms are more favourable here.
+:pushpin: AUTHOR NOTE: Explain the coloured button theory, and how modern day terms are more favourable here.
 
 :mouse: _Explore opening different menu types in other parts of the Squeak interface. Don't worry if you mess something up, you can always close Squeak without saving and then re-open it in the last saved state — before you messed it up._ 😉 
 
