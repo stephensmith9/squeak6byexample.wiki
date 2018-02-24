@@ -91,7 +91,7 @@ The halo menus are probably something you have not seen before. Halos are a powe
 
 :pushpin: AUTHOR NOTE: Explain the coloured button theory, and how modern day terms are more favourable here.
 
-:mouse: _Explore opening different menu types in other parts of the Squeak interface. Don't worry if you mess something up, you can always close Squeak without saving and then re-open it in the last saved state — before you messed it up._ 😉 
+:mouse: _Explore opening different menu types in other parts of the Squeak interface. Don't worry if you mess something up, you can always close Squeak without saving and then re-open it in the last saved state — before you messed it up._ :wink: 
 
 To be continued...
 
