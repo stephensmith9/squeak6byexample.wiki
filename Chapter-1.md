@@ -47,13 +47,13 @@ Alternate methods are:
 - at the command line type the name of the virtual machine followed by the path to the .image file
 - double-click the .image file
 
-⚠️ Be careful when double-clicking the image file if you have multiple VMs installed on your machine — the operating system may not automatically pick the right one. In this case, it is safer to drag and drop the image onto the intended virtual machine or to use the command line.
+:warning: Be careful when double-clicking the image file if you have multiple VMs installed on your machine — the operating system may not automatically pick the right one. In this case, it is safer to drag and drop the image onto the intended virtual machine or to use the command line.
 
 :mouse: _Start Squeak._
 
 Once Squeak launches, you will see a single window (see Figure 1.2), with two options: Configure or Skip. If you select the Configure option you will be guided through some common settings. We recommend you select Configure as the guided portion provides good explanations of some common settings. If you choose Skip, defaults will be selected for you but you can always change any of the settings later from the main menu.
 
-ℹ️ _If some of the text appears hidden or obscured during the guided portion of the initial configuration, simply make the window larger (or full-screen) and the layout will auto-adjust._
+:information_source: _If some of the text appears hidden or obscured during the guided portion of the initial configuration, simply make the window larger (or full-screen) and the layout will auto-adjust._
 
 ![Initial Screen](https://github.com/stephensmith9/squeak6byexample/raw/master/figures/figure-1-2-initial-screen.png)
 
@@ -75,13 +75,13 @@ The first thing we'll introduce is the World menu, which you may have already ac
 
 Notice that the menu will disappear if you click on the desktop again. Squeak menus stay open after a click-and-release action but only for you to select an option from the menu (the technical term for this is _modality_ — we say that the menu is _modal_). If you want the menu to stay open indefinitely, press the pushpin icon at the top right of the menu. Now you can click outside the menu and it will stay open (though if you click on the desktop again you'll get a second World menu).
 
-ℹ️ _The Welcome to Squeak window is an example of a non-model window._
+:information_source: _The Welcome to Squeak window is an example of a non-model window._
 
 Once pinned, the menu can easily be closed (click the red X icon at the top left) and even moved around the screen by grabbing the title of the menu and dragging it. See, we told you it would be easy to use the UI!
 
 :mouse: _Try opening the World menu, pinning it, repositioning it, and finally closing it._
 
-Other menu types also exist — context and halo menus. If you right-click (or context-click — use the opposite button you used to bring up the _World_ menu) you will get a context menu (see Figure 1.4 below). It's a completely different _world_ menu. It not only has less options but it's also titled 'world', without a capital 'W' (the lowercase name is just to differentiate it from the main World menu — context menus do not always have titles and it's not a requirement for them to be lowercase). Just as with most modern operating systems, the context-menus do what you expect them to do — they provide functions in the context of where you selected to open them.
+Other menu types also exist — context and halo menus. If you right-click (or context-click — use the opposite button you used to bring up the _World_ menu) you will get a context menu (see Figure 1.4 below). It's a completely different _world_ menu. It not only has fewer options but it's also titled 'world', without a capital 'W' (the lowercase name is just to differentiate it from the main World menu — context menus do not always have titles and it's not a requirement for them to be lowercase). Just as with most modern operating systems, the context-menus do what you expect them to do — they provide functions in the context of where you selected to open them.
 
 ![Context Menu](https://github.com/stephensmith9/squeak6byexample/raw/master/figures/figure-1-4-contextmenu.png)
 
