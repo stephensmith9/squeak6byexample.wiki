@@ -75,7 +75,7 @@ The first thing we'll introduce is the World menu, which you may have already ac
 
 Notice that the menu will disappear if you click on the desktop again. Squeak menus stay open after a click-and-release action but only for you to select an option from the menu (the technical term for this is _modality_ — we say that the menu is _modal_). If you want the menu to stay open indefinitely, press the pushpin icon at the top right of the menu. Now you can click outside the menu and it will stay open (though if you click on the desktop again you'll get a second World menu).
 
-:information_source: _The Welcome to Squeak window is an example of a non-model window._
+:information_source: _The Welcome to Squeak window is an example of a non-modal window._
 
 Once pinned, the menu can easily be closed (click the red X icon at the top left) and even moved around the screen by grabbing the title of the menu and dragging it. See, we told you it would be easy to use the UI!
 
