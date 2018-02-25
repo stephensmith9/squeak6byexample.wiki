@@ -67,7 +67,7 @@ A good place to get started is to read the _Welcome to Squeak_ window. The Help 
 
 If you are impatient and don't like to read, it may not be obvious how to do anything within the user interface (UI). Especially since the Squeak UI is not anything like your operating system's UI. This might seem strange to you, but it's intentional. On every platform that you use Squeak, your UI will look identical. The advantage is obvious, but some see this as a disadvantage — your users are already familiar with their operating system's UI and now have to learn another. Do not fear, the UI controls are very intuitive, even for first-time users.
 
-The first thing we'll introduce is the World menu, which you may have already accidentally opened, by clicking on the empty (dark gray) desktop, anywhere outside the _Welcome to Squeak_ window. The menu will appear as in Figure 1.3 below.
+The first thing we'll introduce is the World menu, which you may have already accidentally opened, by clicking (with your primary mouse button) on the empty (dark gray) desktop, anywhere outside the _Welcome to Squeak_ window. The menu will appear as in Figure 1.3 below.
 
 ![World Menu](https://github.com/stephensmith9/squeak6byexample/raw/master/figures/figure-1-3-worldmenu.png)
 
@@ -81,7 +81,7 @@ Once pinned, the menu can easily be closed (click the red X icon at the top left
 
 :mouse: _Try opening the World menu, pinning it, repositioning it, and finally closing it._
 
-Other menu types also exist — context and halo menus. If you right-click (or context-click — use the opposite button you used to bring up the _World_ menu) you will get a context menu (see Figure 1.4 below). It's a completely different _world_ menu. It not only has fewer options but it's also titled 'world', without a capital 'W' (the lowercase name is just to differentiate it from the main World menu — context menus do not always have titles and it's not a requirement for them to be lowercase). Just as with most modern operating systems, the context-menus do what you expect them to do — they provide functions in the context of where you selected to open them.
+Other menu types also exist — context and halo menus. If you click with your secondary mouse button (sometimes called _right-click_ — use the opposite button you used to bring up the _World_ menu) you will get a context menu (see Figure 1.4 below). It's a completely different _world_ menu. It not only has fewer options but it's also titled 'world', without a capital 'W' (the lowercase name is just to differentiate it from the main World menu — context menus do not always have titles and it's not a requirement for them to be lowercase). Just as with most modern operating systems, the context-menus do what you expect them to do — they provide functions in the context of where you selected to open them.
 
 ![Context Menu](https://github.com/stephensmith9/squeak6byexample/raw/master/figures/figure-1-4-contextmenu.png)
 
@@ -89,7 +89,68 @@ Other menu types also exist — context and halo menus. If you right-click (or c
 
 The halo menus are probably something you have not seen before. Halos are a powerful feature of graphical-driven development and can be used extensively in the Squeak UI. But before we show you how to open and use them, we need to address the elephant in the room — naming mouse buttons.
 
-:pushpin: AUTHOR NOTE: Explain the coloured button theory, and how modern day terms are more favourable here.
+### Of Mice and Men
+
+In the early days of Squeak the mouse buttons were referred to by colours — red, yellow, and blue. The reason is detailed [here](http://wiki.squeak.org/squeak/897) on the Squeak wiki (along with explanations of the mapping of colours to functionality). 
+
+Basically, the original computers in use when Smalltalk-80 was written had 3-button mice. It was thought to be a good idea to name the buttons after colours to help identify them — some of the mice even had _actual_ coloured buttons! It was a bad idea in hindsight (which button is the red one again?) but at the time the computer mouse was brand new and we hadn't developed concepts like naming the buttons primary and secondary, concepts that we now accept as common knowledge. 
+
+The problem with referencing coloured mouse buttons is that you actually have to put coloured labels on your mouse to remember which colour belongs to which button. When an author writes ''use the red button", it doesn't immediately come to mind which button he or she is talking about. And what about left-handed users?
+
+:information_source: _There are differing opinions on this (see Andrew P. Black's wiki entry [here](http://wiki.squeak.org/squeak/2331)) but I think most Squeakers have accepted that colours were a bad idea now._
+
+Documentation still exists to this day that uses these colours to refer to the buttons. If you come across such documentation, use this guide [here](http://wiki.squeak.org/squeak/897) on the Squeak wiki to figure out which button is being referenced. It might be useful to print a note and stick it on your monitor if you read other (older) documentation later as you continue working with Squeak.
+
+For this book we won't use confusing colours. Nor will we use the common practice of calling button actions _left-click_ and _right-click_ as this ignores our left-handed friends (though I'm sure their brains have "rewired" themselves to do the context-switch without even thinking about it). 
+
+We will refer to mouse buttons by their meanings, which we'll explain shortly. A standard 3-button mouse is rare to find nowadays. Typically external mice have two buttons and a scroll wheel. The scroll wheel on most mice can act as a button by pressing down on it. Don't worry if your mouse doesn't have a scroll wheel, or even if it just has one button (common with Apple mice). We'll show you how to use key-modifiers to emulate the missing buttons.
+
+Now for the _official_ explanation of button naming for this book. There are three distinct mouse actions that can be performed in Squeak:
+
+1. primary
+1. secondary
+1. meta (or tertiary)
+
+Let's prefer _meta_ over _tertiary_ because it's easier to say and spell :wink:. 
+
+To summarize their uses:
+
+**primary** — used to _select_ things (commonly referred to as _left-click_)
+
+**secondary** — used to open _popup-menus_ (commonly referred to as _right-click_ or _context-click_)
+
+**meta** — used to perform additional _operations_ (sometimes referred to as _alt-click_)
+
+The _primary_ button is the one that you used to open the "World" menu in Figure 1.3. The _secondary_ button is the one that you used to open the "world" menu in Figure 1.4. The _meta_ button is the one we will use to open the Halos.
+
+But first, we have to help you figure out what your meta mouse button is, depending on the type of mouse you have (or laptop touchpad). Here is a table that will guide you, from the previously mentioned link about mouse button colours in the Squeak wiki:
+
+| mouse-type | red:primary | yellow:secondary | blue:meta, tertiary |
+| ---------- | ----------- | ---------------- | ------------------- |
+| 3-button mice | left-mouse | middle-mouse | right-mouse |
+| Win32 (2-button) | left-mouse | right-mouse | alt-left-mouse |
+| mac (1-button) | mouse | option-mouse | cmd-mouse |
+| function | **select** | **menu** | **meta operation** |
+
+**Note:** the first two rows in the table above assume a right-handed user — switch the words _right_ and _left_ if you are a left-handed user.
+
+It's possible for the _secondary_ and _meta_ buttons to get swapped in some operating systems so there is an option in the Preferences tool for Squeak to swap these two buttons. It's really up to you how you prefer your buttons to be mapped so use the configuration that is comfortable for you. Basically, all you have to do is make sure you have three distinct mouse actions. You need a _primary-click_, _secondary-click_, and _meta-click_ to perform all the mouse actions that Squeak understands.
+
+The current author has a 2-button Windows mouse with a scroll wheel and doesn't like clicking the scroll wheel — it's awkward — so he holds down the Alt key while pressing the primary button to perform meta actions (referred to as _alt-left-mouse_ in the table above).
+
+:mouse: _Try out your mouse or touchpad configuration and see what works for you. You may very well find that the defaults are what you prefer and you are ready to proceed. If not, open the Preferences tool (from the main menu under Tools then Preferences) and search for 'mouse' then enable the option to 'swapMouseButtons'._ 
+
+:information_source: _If you think this was a long, detailed, and unnecessary explanation you are probably correct in your thinking. Most users just figure out the mouse buttons on their own. But we're obligated to help you out as authors._ :wink:
+
+So how about those halo menus? ...
+
+By now you should know how to _meta-click_ your mouse. The meta-click will bring up the _halos_ on a window or object in the Squeak UI. Simply open any window in Squeak, meta-click on it and you'll see the halo menu open around the window (see Figure 1.5 below for an example of halos opened on a Workspace window).
+
+![Workspace Halo](https://github.com/stephensmith9/squeak6byexample/raw/master/figures/figure-1-5-workspace-halo.png)
+
+> Figure 1.5: Workspace Halos
+
+:mouse: _From the main menu select the Tools menu then select Workspace. Meta-click on the opened Workspace window (target the middle of the window) and then with your primary button try holding and dragging the blue 'Rotate' halo button at the bottom left corner. Hover over the other halo buttons for a hint about their functionality. When you're done, close the Workspace window by clicking the X halo button at the top left._
 
 :mouse: _Explore opening different menu types in other parts of the Squeak interface. Don't worry if you mess something up, you can always close Squeak without saving and then re-open it in the last saved state — before you messed it up._ :wink: 
 
