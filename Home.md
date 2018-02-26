@@ -12,7 +12,7 @@ _You are free to:_
 _under the following conditions:_
 
 * **Attribution** You must attribute the work in the manner specified by the author or licensor (but not in any way that suggests that they endorse you or your use of the work)
-* **Share Alike** If you alter, transform, or build upon this work, you may distribute the resulting work on under the same, similar or a compatible license
+* **Share Alike** If you alter, transform, or build upon this work, you may distribute the resulting work under the same, similar or a compatible license
 
 * For any reuse or distribution, you must make clear to others the license terms of this work
 * Any of the conditions can be waived if you get permission from the copyright holder
