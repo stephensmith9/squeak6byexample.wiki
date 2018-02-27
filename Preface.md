@@ -1,3 +1,5 @@
+:warning: **Note:** the book has been moved to GitBook [here](https://www.gitbook.com/book/stephensmith9/squeak-6-by-example). Please visit GitBook for the latest updates.
+
 ## What is Squeak?
 
 Squeak is a modern, open source, full-featured implementation of the Smalltalk programming language and environment. Squeak is highly portable — even its virtual machine is written entirely in Smalltalk, making it easy to debug, analyze, and change. Squeak is the vehicle for a wide range of innovative projects from multimedia applications and educational platforms to commercial web development
