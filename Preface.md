@@ -9,7 +9,7 @@ This book presents the various aspects of Squeak, starting with the basics, and 
 
 This book will not teach you how to program. The reader should have some familiarity with programming languages. Some background in object-oriented programming would be helpful.
 
-This book will introduce the Squeak programming environment, the language and the associated tools. You will be exposed to common idioms and practices, but the focus is on the technology, not on object-oriented design. Wherever possible, we will show you lots of examples. (We have been inspired by Alec Sharp’s excellent book [_Smalltalk by Example_](http://http://sdmeta.gforge.inria.fr/FreeBooks/ByExample/).)
+This book will introduce the Squeak programming environment, the language and the associated tools. You will be exposed to common idioms and practices, but the focus is on the technology, not on object-oriented design. Wherever possible, we will show you lots of examples. (We have been inspired by Alec Sharp’s excellent book [_Smalltalk by Example_](http://sdmeta.gforge.inria.fr/FreeBooks/ByExample/).)
 
 There are numerous other books on Smalltalk freely available on the web but none of these focuses specifically on Squeak. See for example: [http://stephane.ducasse.free.fr/FreeBooks.html](http://stephane.ducasse.free.fr/FreeBooks.html).
 
