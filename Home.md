@@ -1,3 +1,5 @@
+:warning: **Note:** the book has been moved to GitBook [here](https://www.gitbook.com/book/stephensmith9/squeak-6-by-example). Please visit GitBook for the latest updates.
+
 This wiki is a remix of the original _Squeak by Example_ book Copyright ©️ 2007, 2008, 2009 by Andrew P. Black, Stéphane Ducasse, Oscar Nierstrasz, Damien Pollet, Damien Cassou, and Marcus Denker. 
 
 It attempts to update the original book's content to Squeak 6.0 or later. Even though you are reading this within a wiki, we will still refer to the content in its entirety as a book in the event that it eventually gets published to a different medium.
